@@ -1,0 +1,22 @@
+account_name: ""  # 真实后台显示名，试稿可留空
+mode: auto         # draft 仅本地供稿；auto 需要用户事先授权
+goal: {deadline: null, followers: null, revenue_cny: null}
+rules:
+  ads: true
+  join_activities: true
+  claim_benefits: true
+  reply_comments: false
+profile:
+  niche: ""      # 赛道，建议具体到一个读者问题
+  audience: ""   # 主要读者
+  style: ""      # 口吻、结构或作者视角
+  category: ""   # 按后台可选分类填写，可留空
+  topics: {}     # 如 {入门教程: 0.6, 常见问题: 0.4}
+  sources: []    # 优先使用的资料
+  avoid: []      # 不希望涉及的内容
+  cover_style: "16:9 横版，主体明确，适合手机阅读"
+schedule:  # 北京时间；每个发布窗口从开工起持续 30 分钟
+  morning: {time: "07:00", type: micro, words: [300, 500], cover: false}
+  noon: {time: "11:30", type: micro, words: [300, 500], cover: false}
+  evening: {time: "19:00", type: article, words: [800, 1200], cover: true}
+  recap: {time: "21:30", type: summary}

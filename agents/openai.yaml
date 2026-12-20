@@ -1,0 +1,4 @@
+interface:
+  display_name: "今日头条自动运营助手"
+  short_description: "按自选赛道生成微头条和文章，定时配图发布并汇总运营数据"
+  default_prompt: "用 $toutiao-auto-ops 帮我设置赛道、读者和排期，先生成一份试稿。"

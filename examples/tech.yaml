@@ -1,0 +1,19 @@
+account_name: ""  # 真实后台显示名，试稿可留空
+mode: auto         # draft 仅本地供稿；auto 需要用户事先授权
+goal: {deadline: null, followers: null, revenue_cny: null}
+rules:
+  ads: true
+  join_activities: true
+  claim_benefits: true
+  reply_comments: false
+profile:
+  niche: AI 工具实操
+  audience: 想提高学习效率的大学生
+  style: 从读者任务开始，写操作步骤、验证方法和局限，标明版本
+  topics: {实操教程: 0.7, 常见故障: 0.3}
+  sources: [产品官方文档, 实际操作记录]
+  avoid: [虚构实测, 编造跑分]
+  cover_style: 横版操作示意图，不伪造软件界面
+schedule:
+  tutorial: {time: "18:00", type: article, words: [900, 1500], cover: true}
+  recap: {time: "21:00", type: summary}

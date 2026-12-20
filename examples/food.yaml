@@ -1,0 +1,19 @@
+account_name: ""  # 真实后台显示名，试稿可留空
+mode: auto         # draft 仅本地供稿；auto 需要用户事先授权
+goal: {deadline: null, followers: null, revenue_cny: null}
+rules:
+  ads: true
+  join_activities: true
+  claim_benefits: true
+  reply_comments: false
+profile:
+  niche: 上班族便当
+  audience: 只有半小时准备午饭的上班族
+  style: 列出食材份量、准备顺序、替代食材和容易出错的步骤
+  topics: {一锅饭: 0.5, 快手菜: 0.5}
+  sources: [用户提供的菜谱与制作记录]
+  avoid: [虚构试吃经历, 宣称治疗功效]
+  cover_style: 自然光成品俯拍，示意图注明来源
+schedule:
+  lunch: {time: "10:30", type: micro, words: [200, 400], cover: true}
+  recap: {time: "20:00", type: summary}
